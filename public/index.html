@@ -25,12 +25,13 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="LearnCoding">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <link rel="stylesheet" href="/styles.css?v=20261127-polish">
+  <link rel="stylesheet" href="/styles.css?v=20261128-hour-build">
   <script src="https://accounts.google.com/gsi/client" async defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js" defer></script>
   <script src="/app.js" defer></script>
+  <script src="/hour-build.js" defer></script>
 </head>
 <body>
   <div class="progress-track" aria-hidden="true"><div id="top-progress" class="progress-value"></div></div>
@@ -83,6 +84,30 @@
       <section class="daily-ai-card" aria-labelledby="daily-ai-title"><div class="daily-ai-heading"><div><p class="eyebrow">YOUR DAILY AI SPARK · 5 MINUTES</p><h2 id="daily-ai-title">A little AI learning, every day</h2><p class="muted">A 14-day rotating series keeps one new AI idea ready each day. Explore, try a tiny activity, and save practice to your calendar.</p></div><div class="daily-nav"><button id="daily-prev" type="button" aria-label="Previous daily lesson">‹</button><span id="daily-date-label">Today</span><button id="daily-next" type="button" aria-label="Next daily lesson">›</button></div></div><div id="daily-lesson"></div></section>
       <section class="reading-shelf" aria-labelledby="reading-title"><div class="section-title-row"><div><p class="eyebrow">YOUR READING QUEST</p><h2 id="reading-title">Ideas from trusted AI educators</h2><p class="muted">Short, plain-language summaries lead to original lessons from trusted education and research organizations.</p></div><span id="reading-day-label" class="mission-count">Article of the day</span></div><div id="article-of-day"></div><details class="reading-more"><summary>Explore all reading summaries</summary><div id="reading-list" class="reading-grid"></div></details></section>
       <section id="membership-card" class="membership-card" aria-labelledby="membership-title"><div class="membership-copy"><p class="eyebrow">FREE TO START · MORE WHEN YOU’RE READY</p><h2 id="membership-title">Choose how far you want to go.</h2><p>Every signed-in learner gets the daily AI lesson, article of the day, and mini-game missions. LeArNCoDiNg Plus unlocks the complete 60-minute creator quest and deeper project practice.</p><ul><li>All six guided creator lessons</li><li>Detailed project checkpoints and reflections</li><li>Python, JavaScript, HTML, and CSS learning paths</li><li>Ongoing AI concepts: prompting, data, model limits, and responsible use</li></ul><p id="membership-status" class="membership-status" role="status" aria-live="polite">Checking membership options…</p><div class="membership-actions"><button id="membership-cta" class="button primary" type="button" disabled>Loading membership options…</button><button id="membership-manage" class="button" type="button" hidden>Manage or cancel membership</button></div><small id="membership-note">Membership checkout is securely handled by the payment provider. Ask a parent or guardian before starting a paid plan.</small></div><div class="membership-side"><span class="membership-mark" aria-hidden="true">LC+</span><strong>LeArNCoDiNg Plus</strong><span>Go beyond the daily spark</span></div></section>
+      <section id="one-hour-build" class="hour-build" aria-labelledby="hour-build-title">
+        <div class="section-title-row hour-build-heading">
+          <div><p class="eyebrow">FREE · ABOUT 1 HOUR · MAKE SOMETHING REAL</p><h2 id="hour-build-title">Make your own color quiz game</h2><p class="muted">Plan it, customize it, play it, and learn how HTML, CSS, and JavaScript bring it to life. Your work saves in this browser on this device.</p></div>
+          <span class="mission-count">6 mini missions · about 10 min each</span>
+        </div>
+        <div class="hour-progress-row"><label for="hour-progress">Your build</label><progress id="hour-progress" max="6" value="0">0 of 6</progress><span id="hour-progress-text" class="mission-count">0 of 6 done</span></div>
+        <div class="hour-builder-grid">
+          <form id="hour-builder-form" class="hour-builder-controls">
+            <h3>Design your game</h3><p class="muted">Change these details and your game updates as you build.</p>
+            <label class="field">Game name<input id="hour-game-title" maxlength="45" value="Color Quest"></label>
+            <label class="field">Your question<input id="hour-game-question" maxlength="140" value="Which color is made by mixing blue and yellow?"></label>
+            <div class="hour-option-grid">
+              <label class="field">Choice 1<input id="hour-option-0" maxlength="50" value="Green"></label>
+              <label class="field">Choice 2<input id="hour-option-1" maxlength="50" value="Purple"></label>
+              <label class="field">Choice 3<input id="hour-option-2" maxlength="50" value="Orange"></label>
+              <label class="field">Choice 4<input id="hour-option-3" maxlength="50" value="Pink"></label>
+            </div>
+            <div class="hour-design-row"><label class="field">Correct choice<select id="hour-correct-answer"><option value="0">Choice 1</option><option value="1">Choice 2</option><option value="2">Choice 3</option><option value="3">Choice 4</option></select></label><label class="field hour-color-field">Game color<input id="hour-accent" type="color" value="#6651d8" aria-label="Choose your game color"></label></div>
+          </form>
+          <section class="hour-preview-wrap" aria-labelledby="hour-preview-title"><div class="hour-preview-label"><h3 id="hour-preview-title">Play your game</h3><span>LIVE PREVIEW</span></div><div id="hour-game-preview" class="hour-game-preview"></div><p class="hour-privacy-note">Your game stays on this device. The preview does not send your writing anywhere.</p></section>
+        </div>
+        <details class="hour-code-details"><summary>See the code your choices create</summary><p class="muted">These are small real examples from your project. Try spotting what changes when you edit the game.</p><div class="hour-code-grid"><section><h4>HTML · the game’s parts</h4><pre id="hour-html-code"></pre></section><section><h4>CSS · the look</h4><pre id="hour-css-code"></pre></section><section><h4>JavaScript · the rules</h4><pre id="hour-js-code"></pre></section></div></details>
+        <div class="hour-missions"><div><p class="eyebrow">THE ONE-HOUR BUILD</p><h3>Six small steps</h3></div><div id="hour-step-list" class="hour-step-list"></div><article id="hour-step-detail" class="hour-step-detail" aria-live="polite"></article></div>
+      </section>
       <section class="course-path" aria-labelledby="course-title"><div class="section-title-row"><div><p class="eyebrow">THE 60-MINUTE CREATOR QUEST</p><h2 id="course-title">Build a web project, one level at a time</h2><p class="muted">Follow a story about a student maker lab building a learning tool. Each 10-minute mission teaches one skill, gives you a hands-on task, and ends with a checkpoint. Start the first two free; LeArNCoDiNg Plus opens the full quest.</p></div><span id="course-progress-count" class="mission-count">0 of 6 lessons complete</span></div><div id="course-progress-track" class="course-progress-track" role="progressbar" aria-label="Course progress" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0"><span id="course-progress-fill"></span></div><div class="quest-rhythm" aria-label="How each mission works"><div><span>01</span><strong>Read the mission</strong><small>Find the goal in the story</small></div><div><span>02</span><strong>Learn a tool</strong><small>See a short example</small></div><div><span>03</span><strong>Try the task</strong><small>Make a small change</small></div><div><span>04</span><strong>Check your work</strong><small>Answer and reflect</small></div></div><div id="course-grid" class="course-grid"></div></section>
       <div class="arcade-layout">
         <div class="arcade-main"><div class="section-title-row"><div><p class="eyebrow">CHOOSE YOUR NEXT MISSION</p><h2>Mini-game missions</h2></div><span id="missions-complete" class="mission-count">0 of 4 cleared</span></div>
