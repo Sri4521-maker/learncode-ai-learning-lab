@@ -1008,7 +1008,7 @@
       button.disabled = false;
       $('#membership-note').textContent = 'Price and billing terms are shown by the payment provider before you confirm.';
     } else {
-      $('#membership-status').textContent = message || 'Your free lessons, daily AI idea, articles, and mini-games are available now. Plus is not available to buy yet.';
+      $('#membership-status').textContent = 'Your free lessons, daily AI idea, articles, and mini-games are available now. Plus is not available to buy yet.';
       button.textContent = 'Plus is not available yet';
       button.disabled = true;
       $('#membership-note').textContent = 'No payment can be made right now. Ask a parent or guardian to review any future paid plan.';
