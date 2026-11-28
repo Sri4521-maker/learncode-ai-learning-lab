@@ -1,9 +1,10 @@
-const CACHE_NAME = 'learncoding-shell-v15';
+const CACHE_NAME = 'learncoding-shell-v16';
 const APP_SHELL = [
   '/',
   '/index.html',
-  '/styles.css?v=20261127-polish',
+  '/styles.css?v=20261128-hour-build',
   '/app.js',
+  '/hour-build.js',
   '/manifest.webmanifest',
   '/favicon.svg',
   '/favicon.png',
